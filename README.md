@@ -1,63 +1,69 @@
-### Oi 👋 
-
-<div>
-  <img src="https://cdn.pixabay.com/photo/2018/05/08/08/44/artificial-intelligence-3382507_1280.jpg" width="350" align="right" style="margin-left: 50px;">
-  <p align="left">
-    Meu nome é Artur e tenho 22 anos. <br> <br>
-    - 👨‍💻 Sou um Desenvolvedor em formação, atualmente cursando Analise e desenvolvimento de sistemas na universidade Veiga de Almeida. <br> <br>
-   
-  </p>
-</div>
-
-## 🔥 Linguagens e ferramentas
-
+<img src="./assets/header.svg" alt="Artur Mineiro, desenvolvedor full-stack. Do código ao deploy, com produtos no ar." width="100%">
 
 <p align="center">
-  <table>
-    <tr>
-      <td><strong>frontend</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" width="75px" height="25px"/>
-        <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" height="25px" width="65px">
-        <img height="25px" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" width="105px"/>
-         <img height="25px" src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" width="105px"/>
-        <img height="25px" src="https://img.shields.io/badge/Angular-0F0F11.svg?style=for-the-badge&logo=Angular&logoColor=white" width="85px"/>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>backend</strong></td>
-      <td>
-        <img height="25px" src="https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=PHP&logoColor=white" width="65px"/>
-        <img height="25px" src="https://img.shields.io/badge/Laravel-FF2D20.svg?style=for-the-badge&logo=Laravel&logoColor=white" width="90px"/>
-      </td>
-    </tr>
-      <td><strong>banco de dados</strong></td>
-      <td>
-        <img height="25px" src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" width="75px"/>
-          <img height="25px" src="https://img.shields.io/badge/PostgreSQL-4169E1.svg?style=for-the-badge&logo=PostgreSQL&logoColor=white" style="max-width: 100%;">
-      </td>
-    </tr>
-    <tr>
-      <td><strong>Desenvolvimento</strong></td>
-      <td>
-        <img height="25px" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" width="160px"/>
-        <img src="https://img.shields.io/badge/Sublime%20Text-FF9800.svg?style=for-the-badge&logo=Sublime-Text&logoColor=white" data-canonical-src="https://img.shields.io/badge/GitHub-%2312100E.svg?&amp;style=for-the-badge&amp;logo=Github&amp;logoColor=white" style="max-width: 100%;">
-      </td>
-    </tr>
-     <tr>
-    <td><strong>Sistemas Operacionais</strong></td>
-    <td>
-      <img height="25px" src="https://img.shields.io/badge/Linux-FCC624.svg?style=for-the-badge&logo=Linux&logoColor=black" width="100px"/>
-      <img height="25px" src="https://img.shields.io/badge/Windows-0078D6.svg?style=for-the-badge&logo=Windows&logoColor=white" width="105px"/>
-    </td>
-  </tr>
-  </table>
+  <a href="https://www.linkedin.com/in/artur-mineiro/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://github.com/ArturMineiro/Portf-lio/blob/main/public/arquivos/curriculo_artur.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-7C3AED?style=for-the-badge" alt="Currículo em PDF"></a>
+  <a href="https://forgedevapps.com"><img src="https://img.shields.io/badge/ForgeDevApps-site-0F172A?style=for-the-badge" alt="Site da ForgeDevApps"></a>
 </p>
 
+## Oi, eu sou o Artur 👋
 
+Sou desenvolvedor full-stack com mais de 3 anos de experiência, formado em Análise e Desenvolvimento de Sistemas pela Universidade Veiga de Almeida.
 
+- 💼 Na **Solution TI**, desenvolvo e sustento o sistema de **emplacamento digital do Detran-PE**, com Java, Groovy/Grails, React e TypeScript.
+- 🚀 Fora do trabalho, crio produtos próprios e sites para clientes na **[ForgeDevApps](https://forgedevapps.com)**, cuidando também de Docker, CI/CD e servidor.
+- 🤖 Uso agentes de IA (Claude Code) no dia a dia. Eu defino o escopo, reviso cada mudança e respondo pelo que vai para produção.
+- 💬 Estou aberto a vagas, freelas e boas conversas sobre desenvolvimento web.
 
-## 👥 Contato
-<p>📧 Email: arturmineiro2@homtail.com</p>
-<p>📱 Celular: (21) 97408-1023</p>
-<a align="center" href="https://www.linkedin.com/in/artur-mineiro-2871b021a/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white](https://www.linkedin.com/in/artur-mineiro-2871b021a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)https://www.linkedin.com/in/artur-mineiro-2871b021a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" height="30px" target="_blank"></a>
+## 🚀 No ar
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://bateuafomeapp.forgedevapps.com"><img src="https://raw.githubusercontent.com/ArturMineiro/forge_dev_apps/main/public/bateuafome.webp" alt="Página inicial do Bateu a Fome" width="100%"></a>
+      <h3><a href="https://bateuafomeapp.forgedevapps.com">Bateu a Fome</a></h3>
+      <p>Cardápio online multiloja para pequenos negócios de comida. O cliente monta o pedido e ele chega pronto no WhatsApp da loja, sem comissão por venda.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://afinances.forgedevapps.com"><img src="https://raw.githubusercontent.com/ArturMineiro/forge_dev_apps/main/public/afinances-cover.webp" alt="Apresentação do aFinances" width="100%"></a>
+      <h3><a href="https://afinances.forgedevapps.com">aFinances</a></h3>
+      <p>Controle financeiro com contas, cartões, parcelas e saldo previsto. Feito com React 19, Express, Prisma e PostgreSQL.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://routeflow.forgedevapps.com"><img src="https://raw.githubusercontent.com/ArturMineiro/forge_dev_apps/main/public/routeflow.webp" alt="Página inicial do RouteFlow" width="100%"></a>
+      <h3><a href="https://routeflow.forgedevapps.com">RouteFlow</a></h3>
+      <p>Gestão de equipes de campo: rotas, agenda, visitas com fotos, despesas e relatórios, no computador e no celular.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://steakburger.forgedevapps.com"><img src="https://raw.githubusercontent.com/ArturMineiro/forge_dev_apps/main/public/steakburger.webp" alt="Cardápio digital da Steak Burger" width="100%"></a>
+      <h3><a href="https://steakburger.forgedevapps.com">Steak Burger</a></h3>
+      <p>Cardápio digital com busca, PDF e QR Codes para as mesas. Feito com Astro e testado com Playwright e Vitest. <a href="https://github.com/ArturMineiro/stackburguer">Ver código</a></p>
+    </td>
+  </tr>
+</table>
+
+**Também no ar:** [Rota Sob Controle](https://rotasobcontrole.app), app de finanças para motoristas e entregadores. Foi feito em equipe de três, e eu fiquei à frente da infraestrutura, do deploy e da autenticação.
+
+## 📂 Código aberto para ver
+
+| Projeto | O que faz | Stack |
+| --- | --- | --- |
+| **[Navalha](https://github.com/ArturMineiro/agenda_barber)** | Agenda online para barbearias: cada uma tem seu link, seu painel e a opção de horário marcado ou fila por ordem de chegada | React, Express, Prisma, PostgreSQL |
+| **[RecebeAqui](https://github.com/ArturMineiro/Projeto-Santo-Amaro)** | Encomendas de associações de moradores, com aviso por WhatsApp ou e-mail e código de retirada | Laravel, React, MySQL, Docker |
+| **[E-commerce white-label](https://github.com/ArturMineiro/e-commerce)** | Loja virtual personalizável pelo painel, com pagamento pelo Mercado Pago | Laravel, React, TypeScript, MySQL |
+| **[Cadastro de endereços](https://github.com/ArturMineiro/cadastro-de-enderecos)** | Gerenciador de endereços que sobe inteiro com um comando | Java 21, Spring Boot, React, Docker |
+
+## 🛠️ Tecnologias
+
+| Área | O que uso |
+| --- | --- |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=react,ts,js,angular,astro,tailwind,vite" alt="React, TypeScript, JavaScript, Angular, Astro, Tailwind CSS e Vite" height="40"> |
+| **Back-end** | <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,nodejs,express,python" alt="Java, Spring Boot, PHP, Laravel, Node.js, Express e Python" height="40"><br>e também Groovy/Grails |
+| **Banco de dados** | <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" alt="PostgreSQL, MySQL e Prisma" height="40"> |
+| **Infra e testes** | <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,nginx,git,vitest" alt="Docker, GitHub Actions, Linux, Nginx, Git e Vitest" height="40"><br>e também Playwright e Caddy |
+
+## 📫 Vamos conversar
+
+O melhor caminho é o **[LinkedIn](https://www.linkedin.com/in/artur-mineiro/)**. Se preferir, meu [currículo em PDF](https://github.com/ArturMineiro/Portf-lio/blob/main/public/arquivos/curriculo_artur.pdf) traz a trajetória completa.
