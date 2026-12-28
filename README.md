@@ -46,7 +46,7 @@ Sou desenvolvedor full-stack com mais de 3 anos de experiência, formado em Aná
 
 **Também no ar:** [Rota Sob Controle](https://rotasobcontrole.app), app de finanças para motoristas e entregadores. Foi feito em equipe de três, e eu fiquei à frente da infraestrutura, do deploy e da autenticação.
 
-## 📂 Código aberto para ver
+## 📂 Código para explorar
 
 | Projeto | O que faz | Stack |
 | --- | --- | --- |
