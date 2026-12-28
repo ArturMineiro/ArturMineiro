@@ -8,7 +8,7 @@
 
 ## Oi, eu sou o Artur 👋
 
-<img src="https://cdn.pixabay.com/photo/2018/05/08/08/44/artificial-intelligence-3382507_1280.jpg" alt="Ilustração de inteligência artificial" width="350" align="right">
+<img src="https://cdn.pixabay.com/photo/2018/05/08/08/44/artificial-intelligence-3382507_1280.jpg" alt="Ilustração de inteligência artificial" width="340" align="right" hspace="16">
 
 Sou desenvolvedor full-stack com mais de 3 anos de experiência, formado em Análise e Desenvolvimento de Sistemas pela Universidade Veiga de Almeida.
 
